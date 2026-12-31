@@ -1,0 +1,3023 @@
+{
+ "version": 1,
+ "generated": "2026-12-31",
+ "source": {
+  "name": "PhET Interactive Simulations",
+  "publisher": "University of Colorado Boulder",
+  "licence": "CC BY-NC 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "attribution": "PhET Interactive Simulations, University of Colorado Boulder",
+  "site": "https://phet.colorado.edu",
+  "note": "Non-commercial use only. Remove if EduGo ever carries ads or a paid tier."
+ },
+ "base": "https://REPLACE-WITH-HOST/sims/v1/",
+ "count": 128,
+ "bytes": 384829894,
+ "sims": [
+  {
+   "id": "acid-base-solutions",
+   "title": "Acid-Base Solutions",
+   "subjects": [
+    "Chemistry"
+   ],
+   "levels": [
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 2597377,
+   "sha256": "ddda150267e6d20e3a2e808fbe97abcf2f3b60be82ef0579b8f0b7dc9288a283",
+   "file": "acid-base-solutions.html",
+   "desc": "How do strong and weak acids differ? Use lab tools on your computer to find out! Dip the paper or the probe into solution to measure the pH, or put in the electrodes to measure the conductivity. Then see how concentration and strength affect pH. Can a weak acid solution have the same pH as a strong ",
+   "version": "1.3.17",
+   "url": "https://phet.colorado.edu/sims/html/acid-base-solutions/1.3.17/acid-base-solutions_en.html"
+  },
+  {
+   "id": "alpha-decay",
+   "title": "Alpha Decay",
+   "subjects": [
+    "Chemistry",
+    "Physics"
+   ],
+   "levels": [
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 2931614,
+   "sha256": "04bf3e05d2ebddf4a38644f71790bfbec15c8e6272faa277874b05624ae199e2",
+   "file": "alpha-decay.html",
+   "desc": "What happens to a nucleus during alpha decay? Watch alpha particles escape from a nucleus and explore how quantum tunneling makes this possible. Discover what half-life means by observing how a sample of atoms decays over time. See how individual decay events are random, yet large samples follow a p",
+   "version": "1.0.2",
+   "url": "https://phet.colorado.edu/sims/html/alpha-decay/1.0.2/alpha-decay_en.html"
+  },
+  {
+   "id": "area-builder",
+   "title": "Area Builder",
+   "subjects": [
+    "Maths"
+   ],
+   "levels": [
+    "elementary-school",
+    "middle-school"
+   ],
+   "classBands": [
+    "1-5",
+    "6-8"
+   ],
+   "siteEligible": true,
+   "bytes": 1284518,
+   "sha256": "1f56e0d59a4cbe43942036b6694e84a5f29fc0ef0c13e22b34dcbb4a9adb0209",
+   "file": "area-builder.html",
+   "desc": "Create your own shapes using colorful blocks and explore the relationship between perimeter and area. Compare the area and perimeter of two shapes side-by-side. Challenge yourself in the game screen to build shapes or find the area of funky figures. Try to collect lots of stars!",
+   "version": "1.1.40",
+   "url": "https://phet.colorado.edu/sims/html/area-builder/1.1.40/area-builder_en.html"
+  },
+  {
+   "id": "area-model-algebra",
+   "title": "Area Model Algebra",
+   "subjects": [
+    "Maths"
+   ],
+   "levels": [
+    "middle-school",
+    "high-school"
+   ],
+   "classBands": [
+    "6-8",
+    "9-12"
+   ],
+   "siteEligible": true,
+   "bytes": 3184572,
+   "sha256": "f80d76eba583b7d70128b7741eabbb8143355271571433ece0deaef5576ce761",
+   "file": "area-model-algebra.html",
+   "desc": "Build rectangles of various sizes and relate multiplication to area. Discover new strategies for multiplying algebraic expressions. Use the game screen to test your multiplication and factoring skills!",
+   "version": "1.3.11",
+   "url": "https://phet.colorado.edu/sims/html/area-model-algebra/1.3.11/area-model-algebra_en.html"
+  },
+  {
+   "id": "area-model-decimals",
+   "title": "Area Model Decimals",
+   "subjects": [
+    "Maths"
+   ],
+   "levels": [
+    "elementary-school",
+    "middle-school"
+   ],
+   "classBands": [
+    "1-5",
+    "6-8"
+   ],
+   "siteEligible": true,
+   "bytes": 2386649,
+   "sha256": "9a28a4e3f692564ab9f4316e4f07c29f0f1784b5603347ff5d6e5056c5b785be",
+   "file": "area-model-decimals.html",
+   "desc": "Build rectangles of various sizes and relate multiplication to area. Partition a rectangle into smaller areas and discover new strategies for multiplying decimals!",
+   "version": "1.3.10",
+   "url": "https://phet.colorado.edu/sims/html/area-model-decimals/1.3.10/area-model-decimals_en.html"
+  },
+  {
+   "id": "area-model-introduction",
+   "title": "Area Model Introduction",
+   "subjects": [
+    "Maths"
+   ],
+   "levels": [
+    "elementary-school"
+   ],
+   "classBands": [
+    "1-5"
+   ],
+   "siteEligible": false,
+   "bytes": 2530931,
+   "sha256": "fc8a7e3e770737d3cd366c4f71cf31158a7b9537d56648668ee431a965058094",
+   "file": "area-model-introduction.html",
+   "desc": "Build rectangles of various sizes and relate multiplication to area. Partition a rectangle into two areas to discover the distributive property.",
+   "version": "1.3.10",
+   "url": "https://phet.colorado.edu/sims/html/area-model-introduction/1.3.10/area-model-introduction_en.html"
+  },
+  {
+   "id": "area-model-multiplication",
+   "title": "Area Model Multiplication",
+   "subjects": [
+    "Maths"
+   ],
+   "levels": [
+    "elementary-school",
+    "middle-school"
+   ],
+   "classBands": [
+    "1-5",
+    "6-8"
+   ],
+   "siteEligible": true,
+   "bytes": 3108720,
+   "sha256": "c87d3351e8c38f318e4f9044f13edfeb90279bbbfad9b9c9fbab8647c152baaf",
+   "file": "area-model-multiplication.html",
+   "desc": "Build rectangles of various sizes and relate multiplication to area. Discover new strategies for multiplying large numbers. Use the game screen to test your problem solving strategies!",
+   "version": "1.3.11",
+   "url": "https://phet.colorado.edu/sims/html/area-model-multiplication/1.3.11/area-model-multiplication_en.html"
+  },
+  {
+   "id": "arithmetic",
+   "title": "Arithmetic",
+   "subjects": [
+    "Maths"
+   ],
+   "levels": [
+    "elementary-school",
+    "middle-school"
+   ],
+   "classBands": [
+    "1-5",
+    "6-8"
+   ],
+   "siteEligible": true,
+   "bytes": 3034957,
+   "sha256": "ac65ff83197a3b5d629a30f48a653f89e9d796365eaeb0f6b9a2d35b4997c2fd",
+   "file": "arithmetic.html",
+   "desc": "Remember your multiplication tables? Practice your multiplication, division, and factoring skills with this exciting game. No calculators allowed!",
+   "version": "1.2.10",
+   "url": "https://phet.colorado.edu/sims/html/arithmetic/1.2.10/arithmetic_en.html"
+  },
+  {
+   "id": "atomic-interactions",
+   "title": "Atomic Interactions",
+   "subjects": [
+    "Chemistry",
+    "Physics"
+   ],
+   "levels": [
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 1617996,
+   "sha256": "31a61d39e820bcd75d2dc4ecb9c09b643aabf10ee723a7eb24a548a2ae02c349",
+   "file": "atomic-interactions.html",
+   "desc": "Explore the interactions between various combinations of two atoms. Observe the total force acting on the atoms or the individual attractive and repulsive forces. Customize the attraction to see how changing the atomic diameter and interaction strength affects the interaction.",
+   "version": "1.2.23",
+   "url": "https://phet.colorado.edu/sims/html/atomic-interactions/1.2.23/atomic-interactions_en.html"
+  },
+  {
+   "id": "balancing-act",
+   "title": "Balancing Act",
+   "subjects": [
+    "Maths",
+    "Physics"
+   ],
+   "levels": [
+    "elementary-school",
+    "middle-school",
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "1-5",
+    "6-8",
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 3149665,
+   "sha256": "78cb19e06c63c827d181aeab2ee3814759d855b7b916085eeca8e88a14b5a76d",
+   "file": "balancing-act.html",
+   "desc": "Play with objects on a teeter totter to learn about balance. Test what you've learned by trying the Balance Challenge game.",
+   "version": "1.3.9",
+   "url": "https://phet.colorado.edu/sims/html/balancing-act/1.3.9/balancing-act_en.html"
+  },
+  {
+   "id": "balancing-chemical-equations",
+   "title": "Balancing Chemical Equations",
+   "subjects": [
+    "Chemistry"
+   ],
+   "levels": [
+    "middle-school",
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "6-8",
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 2697290,
+   "sha256": "264483a0a6af2eb9c2133462fa05b8b8783850a2f88a1dfa4345fb2a418a2561",
+   "file": "balancing-chemical-equations.html",
+   "desc": "How do you know if a chemical equation is balanced? What can you change to balance an equation? Play a game to test your ideas!",
+   "version": "2.1.4",
+   "url": "https://phet.colorado.edu/sims/html/balancing-chemical-equations/2.1.4/balancing-chemical-equations_en.html"
+  },
+  {
+   "id": "balloons-and-static-electricity",
+   "title": "Balloons and Static Electricity",
+   "subjects": [
+    "Chemistry",
+    "Earth & Space",
+    "Physics"
+   ],
+   "levels": [
+    "elementary-school",
+    "middle-school",
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "1-5",
+    "6-8",
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 3524024,
+   "sha256": "3ef16d671d3c51b8eab0941c76b87e2b1164a2e375d4b5b32b133a74fbdb261d",
+   "file": "balloons-and-static-electricity.html",
+   "desc": "Grab a balloon to explore concepts of static electricity such as charge transfer, attraction, repulsion, and induced charge.",
+   "version": "1.5.28",
+   "url": "https://phet.colorado.edu/sims/html/balloons-and-static-electricity/1.5.28/balloons-and-static-electricity_en.html"
+  },
+  {
+   "id": "band-structure",
+   "title": "Band Structure",
+   "subjects": [
+    "Chemistry",
+    "Physics"
+   ],
+   "levels": [
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 2936192,
+   "sha256": "291469dc58d94d6a2655057a6af79500ffd0b44bdc0f16252bebd6449c601af5",
+   "file": "band-structure.html",
+   "desc": "Explore the origin of energy bands in crystals of atoms. The structure of these bands determines how materials conduct electricity.",
+   "version": "1.0.0",
+   "url": "https://phet.colorado.edu/sims/html/band-structure/1.0.0/band-structure_en.html"
+  },
+  {
+   "id": "beers-law-lab",
+   "title": "Beer's Law Lab",
+   "subjects": [
+    "Chemistry"
+   ],
+   "levels": [
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 2756596,
+   "sha256": "86679b384b80d06a19227021d1f1094235ee208c78a2bc4a68514aa7a677d807",
+   "file": "beers-law-lab.html",
+   "desc": "\u201cThe thicker the glass, the darker the brew, the less the light that passes through.\u201d Make colorful concentrated and dilute solutions and explore how much light they absorb and transmit using a virtual spectrophotometer!",
+   "version": "1.8.9",
+   "url": "https://phet.colorado.edu/sims/html/beers-law-lab/1.8.9/beers-law-lab_en.html"
+  },
+  {
+   "id": "bending-light",
+   "title": "Bending Light",
+   "subjects": [
+    "Physics"
+   ],
+   "levels": [
+    "elementary-school",
+    "middle-school",
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "1-5",
+    "6-8",
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 3404008,
+   "sha256": "6015a98efa82e3c043beada877f76c1b1acd423fb27c2126a45610628d7aa4f1",
+   "file": "bending-light.html",
+   "desc": "Explore bending of light between two media with different indices of refraction. See how changing from air to water to glass changes the bending angle. Play with prisms of different shapes and make rainbows.",
+   "version": "1.2.7",
+   "url": "https://phet.colorado.edu/sims/html/bending-light/1.2.7/bending-light_en.html"
+  },
+  {
+   "id": "beta-decay",
+   "title": "Beta Decay",
+   "subjects": [
+    "Chemistry",
+    "Physics"
+   ],
+   "levels": [
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 2903153,
+   "sha256": "4ee52e6e3dea3dc6705150dc5b8637e21b9f3deb358b797ac680e6cbb69cef68",
+   "file": "beta-decay.html",
+   "desc": "Watch beta particles escape from a nucleus. Discover what half-life means by observing how a sample of atoms decays over time. See how individual decay events are random, yet large samples follow a predictable exponential pattern.",
+   "version": "1.0.2",
+   "url": "https://phet.colorado.edu/sims/html/beta-decay/1.0.2/beta-decay_en.html"
+  },
+  {
+   "id": "blackbody-spectrum",
+   "title": "Blackbody Spectrum",
+   "subjects": [
+    "Chemistry",
+    "Earth & Space",
+    "Physics"
+   ],
+   "levels": [
+    "middle-school",
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "6-8",
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 1526637,
+   "sha256": "a3cc7f2de3ba81064e4ed6008393e33b3f24b8ff35256c1b6af73c57240b2352",
+   "file": "blackbody-spectrum.html",
+   "desc": "How does the blackbody spectrum of the sun compare to visible light? Learn about the blackbody spectrum of Sirius A, the sun, a light bulb, and the earth. Adjust the temperature to see the wavelength and intensity of the spectrum change. View the color of the peak of the spectral curve.",
+   "version": "1.0.28",
+   "url": "https://phet.colorado.edu/sims/html/blackbody-spectrum/1.0.28/blackbody-spectrum_en.html"
+  },
+  {
+   "id": "bound-state-superposition",
+   "title": "Bound State Superposition",
+   "subjects": [
+    "Chemistry",
+    "Physics"
+   ],
+   "levels": [
+    "university"
+   ],
+   "classBands": [
+    "college"
+   ],
+   "siteEligible": false,
+   "bytes": 2989339,
+   "sha256": "1114f0612cc20841beb186c0a0cbc0a7e102fcbf5d7b29f5cba2f10fca8d2960",
+   "file": "bound-state-superposition.html",
+   "desc": "Explore the energy eigenstates of quantum \"particles\" bound in potential wells and how superpositions of those states evolve in time through their probability density and wave functions.",
+   "version": "1.0.0",
+   "url": "https://phet.colorado.edu/sims/html/bound-state-superposition/1.0.0/bound-state-superposition_en.html"
+  },
+  {
+   "id": "build-a-fraction",
+   "title": "Build a Fraction",
+   "subjects": [
+    "Maths"
+   ],
+   "levels": [
+    "elementary-school",
+    "middle-school"
+   ],
+   "classBands": [
+    "1-5",
+    "6-8"
+   ],
+   "siteEligible": true,
+   "bytes": 1759835,
+   "sha256": "34d04f0ede532725dc81e5c0285567e90e2ea36ff525241629d1f1409dcd75ba",
+   "file": "build-a-fraction.html",
+   "desc": "Build fractions from shapes and numbers to earn stars in this fractions game or explore in the Fractions Lab. Challenge yourself on any level you like. Try to collect lots of stars!",
+   "version": "1.0.33",
+   "url": "https://phet.colorado.edu/sims/html/build-a-fraction/1.0.33/build-a-fraction_en.html"
+  },
+  {
+   "id": "build-a-molecule",
+   "title": "Build a Molecule",
+   "subjects": [
+    "Chemistry"
+   ],
+   "levels": [
+    "middle-school",
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "6-8",
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 8035261,
+   "sha256": "6cefb6fbc2a831ec8b3029b1d890f0765233b2d1eb6dbbb4461445d334b7d975",
+   "file": "build-a-molecule.html",
+   "desc": "Starting from atoms, see how many molecules you can build. Collect your molecules and view them in 3D!",
+   "version": "1.0.27",
+   "url": "https://phet.colorado.edu/sims/html/build-a-molecule/1.0.27/build-a-molecule_en.html"
+  },
+  {
+   "id": "build-a-nucleus",
+   "title": "Build a Nucleus",
+   "subjects": [
+    "Chemistry",
+    "Physics"
+   ],
+   "levels": [
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 2894625,
+   "sha256": "bcd6958a9bf8d2a6b2e71bd44d228d264a606679a47f7bbcc991198a8106caf0",
+   "file": "build-a-nucleus.html",
+   "desc": "How does changing the number of neutrons or protons affect the nuclear species, the stability of a nucleus, and its possible decay mechanisms?  Explore different species, and learn about the common decay paths! Visualize these through the chart of the nuclides and discover the inner energy levels of",
+   "version": "1.1.12",
+   "url": "https://phet.colorado.edu/sims/html/build-a-nucleus/1.1.12/build-a-nucleus_en.html"
+  },
+  {
+   "id": "build-an-atom",
+   "title": "Build an Atom",
+   "subjects": [
+    "Chemistry",
+    "Physics"
+   ],
+   "levels": [
+    "middle-school",
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "6-8",
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 2994966,
+   "sha256": "ea335807fb47369520e9828e695f69a47a8de66192ad4f0a2d3a389d4926bf38",
+   "file": "build-an-atom.html",
+   "desc": "Build an atom out of protons, neutrons, and electrons, and see how the element, charge, and mass change. Then play a game to test your ideas!",
+   "version": "1.9.5",
+   "url": "https://phet.colorado.edu/sims/html/build-an-atom/1.9.5/build-an-atom_en.html"
+  },
+  {
+   "id": "buoyancy",
+   "title": "Buoyancy",
+   "subjects": [
+    "Physics"
+   ],
+   "levels": [
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 5600204,
+   "sha256": "6729935457db051c62fb83b86bfd1fd38489f792b8e3b25714198da7f7f3a678",
+   "file": "buoyancy.html",
+   "desc": "When will objects float, and when will they sink? Learn how buoyancy works and the forces involved by experimenting with objects, like blocks, materials with different shapes, a bottle with substances inside, and blocks in a boat, in a pool with a fluid that can be modified.",
+   "version": "1.2.14",
+   "url": "https://phet.colorado.edu/sims/html/buoyancy/1.2.14/buoyancy_en.html"
+  },
+  {
+   "id": "buoyancy-basics",
+   "title": "Buoyancy: Basics",
+   "subjects": [
+    "Physics"
+   ],
+   "levels": [
+    "middle-school",
+    "high-school"
+   ],
+   "classBands": [
+    "6-8",
+    "9-12"
+   ],
+   "siteEligible": true,
+   "bytes": 4935245,
+   "sha256": "c959b6a5d5ceb0d2b941e08bfc54aa262832f3cbe2ac9042df910b36835fe978",
+   "file": "buoyancy-basics.html",
+   "desc": "When will objects float, and when will they sink? Learn how buoyancy works by experimenting with different blocks, modifying their volume and mass, and placing them in the pool with fluids of different densities.  Analyze the forces generated when the block is inside the pool, and identify the varia",
+   "version": "1.2.13",
+   "url": "https://phet.colorado.edu/sims/html/buoyancy-basics/1.2.13/buoyancy-basics_en.html"
+  },
+  {
+   "id": "calculus-grapher",
+   "title": "Calculus Grapher",
+   "subjects": [
+    "Maths",
+    "Physics"
+   ],
+   "levels": [
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 2771727,
+   "sha256": "0fec105eddc1db7f01c84944c0f666ca072dff8bab38057871fedd2d65b142c6",
+   "file": "calculus-grapher.html",
+   "desc": "Manipulate a graph of any function and see graphs of its integral, first derivative, and second derivative. Drag the tangent line along the curve, and accumulate area under the curve.",
+   "version": "1.1.3",
+   "url": "https://phet.colorado.edu/sims/html/calculus-grapher/1.1.3/calculus-grapher_en.html"
+  },
+  {
+   "id": "capacitor-lab-basics",
+   "title": "Capacitor Lab: Basics",
+   "subjects": [
+    "Physics"
+   ],
+   "levels": [
+    "middle-school",
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "6-8",
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 1535588,
+   "sha256": "b2d13349c28551ea593e8e38b281cd0079dee6a6a2b7d2a793a63e8773eb4f47",
+   "file": "capacitor-lab-basics.html",
+   "desc": "Explore how a capacitor works! Change the size of the plates and the distance between them. Change the voltage and see charges build up on the plates. View the electric field, and measure the voltage. Connect a charged capacitor to a light bulb and observe a discharging RC circuit.",
+   "version": "1.6.41",
+   "url": "https://phet.colorado.edu/sims/html/capacitor-lab-basics/1.6.41/capacitor-lab-basics_en.html"
+  },
+  {
+   "id": "center-and-variability",
+   "title": "Center and Variability",
+   "subjects": [
+    "Maths"
+   ],
+   "levels": [
+    "middle-school"
+   ],
+   "classBands": [
+    "6-8"
+   ],
+   "siteEligible": true,
+   "bytes": 5635053,
+   "sha256": "83793269d167a98a35dc383c7cfbc2809c2f095f9407dae833e694fd12aacf2f",
+   "file": "center-and-variability.html",
+   "desc": "Center and Variability allows students to explore and compare measures of center and variability, including mean, median, range, IQR, and MAD.",
+   "version": "1.2.8",
+   "url": "https://phet.colorado.edu/sims/html/center-and-variability/1.2.8/center-and-variability_en.html"
+  },
+  {
+   "id": "charges-and-fields",
+   "title": "Charges and Fields",
+   "subjects": [
+    "Physics"
+   ],
+   "levels": [
+    "middle-school",
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "6-8",
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 1222244,
+   "sha256": "67c9035fbfdc2e5e431f9bf40ee911320f56a25c505788faa106cc64616a5335",
+   "file": "charges-and-fields.html",
+   "desc": "Arrange positive and negative charges in space and view the resulting electric field and electrostatic potential. Plot equipotential lines and discover their relationship to the electric field. Create models of dipoles, capacitors, and more!",
+   "version": "1.0.69",
+   "url": "https://phet.colorado.edu/sims/html/charges-and-fields/1.0.69/charges-and-fields_en.html"
+  },
+  {
+   "id": "circuit-construction-kit-ac",
+   "title": "Circuit Construction Kit: AC",
+   "subjects": [
+    "Physics"
+   ],
+   "levels": [
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 2375804,
+   "sha256": "13043531d51aa7fa513c48a9a35eb84a57b3a69ce9baf7b172addaf616256be4",
+   "file": "circuit-construction-kit-ac.html",
+   "desc": "Experiment with an electronics kit! Build circuits with batteries, resistors, ideal and non-Ohmic light bulbs, fuses, and switches. Build circuits with AC voltage sources, batteries, resistors, capacitors, inductors, fuses, and switches. Take measurements with a lifelike ammeter and voltmeter and gr",
+   "version": "1.0.25",
+   "url": "https://phet.colorado.edu/sims/html/circuit-construction-kit-ac/1.0.25/circuit-construction-kit-ac_en.html"
+  },
+  {
+   "id": "circuit-construction-kit-ac-virtual-lab",
+   "title": "Circuit Construction Kit: AC - Virtual Lab",
+   "subjects": [
+    "Physics"
+   ],
+   "levels": [
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 2315217,
+   "sha256": "cde038e8f784ed1aaa03a4610b1e951c22cab1c6a28dcbcbcc1f1a943d50c8df",
+   "file": "circuit-construction-kit-ac-virtual-lab.html",
+   "desc": "Do you like Circuit Construction Kit: AC, but want to use only in-line ammeters? This is the sim for you! Experiment with an electronics kit. Build circuits with AC voltage sources, batteries, resistors, capacitors, inductors, fuses, and switches. Take measurements with a lifelike ammeter and voltme",
+   "version": "1.0.24",
+   "url": "https://phet.colorado.edu/sims/html/circuit-construction-kit-ac-virtual-lab/1.0.24/circuit-construction-kit-ac-virtual-lab_en.html"
+  },
+  {
+   "id": "circuit-construction-kit-dc",
+   "title": "Circuit Construction Kit: DC",
+   "subjects": [
+    "Physics"
+   ],
+   "levels": [
+    "elementary-school",
+    "middle-school",
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "1-5",
+    "6-8",
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 3505957,
+   "sha256": "ff014bccb7f587dec5d6da9a960c6ec8d9c5f94ae9db01070b18f568a5425ca4",
+   "file": "circuit-construction-kit-dc.html",
+   "desc": "Experiment with an electronics kit! Build circuits with batteries, resistors, ideal and non-Ohmic light bulbs, fuses, and switches. Determine if everyday objects are conductors or insulators, and take measurements with an ammeter and voltmeter. View the circuit as a schematic diagram, or switch to a",
+   "version": "1.5.4",
+   "url": "https://phet.colorado.edu/sims/html/circuit-construction-kit-dc/1.5.4/circuit-construction-kit-dc_en.html"
+  },
+  {
+   "id": "circuit-construction-kit-dc-virtual-lab",
+   "title": "Circuit Construction Kit: DC - Virtual Lab",
+   "subjects": [
+    "Physics"
+   ],
+   "levels": [
+    "elementary-school",
+    "middle-school",
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "1-5",
+    "6-8",
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 3494495,
+   "sha256": "9323ec631bb26ee35a75527c522697f664a0f19feb385cb13433393b5b1c6400",
+   "file": "circuit-construction-kit-dc-virtual-lab.html",
+   "desc": "Do you like Circuit Construction Kit: DC, but want to use only in-line ammeters? This is the sim for you! Experiment with an electronics kit. Build circuits with batteries, resistors, ideal and non-Ohmic light bulbs, fuses, and switches. Determine if everyday objects are conductors or insulators, an",
+   "version": "1.5.4",
+   "url": "https://phet.colorado.edu/sims/html/circuit-construction-kit-dc-virtual-lab/1.5.4/circuit-construction-kit-dc-virtual-lab_en.html"
+  },
+  {
+   "id": "collision-lab",
+   "title": "Collision Lab",
+   "subjects": [
+    "Physics"
+   ],
+   "levels": [
+    "middle-school",
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "6-8",
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 1558997,
+   "sha256": "edecf7bd1f8a6b8ae98140abcc4e0f704e46b15155688fd1abe4ca99d0629765",
+   "file": "collision-lab.html",
+   "desc": "Investigate simple collisions in 1D and more complex collisions in 2D. Experiment with the number of balls, masses, and initial conditions. Vary the elasticity and see how the total momentum and kinetic energy change during collisions.",
+   "version": "1.1.25",
+   "url": "https://phet.colorado.edu/sims/html/collision-lab/1.1.25/collision-lab_en.html"
+  },
+  {
+   "id": "color-vision",
+   "title": "Color Vision",
+   "subjects": [
+    "Biology",
+    "Physics"
+   ],
+   "levels": [
+    "elementary-school",
+    "middle-school",
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "1-5",
+    "6-8",
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 5770153,
+   "sha256": "7793a6ac3359a04e214c1fc9ed9d1590c7e51db9a6887105808cfc6353eb8225",
+   "file": "color-vision.html",
+   "desc": "Make a whole rainbow by mixing red, green, and blue light. Change the wavelength of a monochromatic beam or filter white light. View the light as a solid beam, or see the individual photons.",
+   "version": "1.3.9",
+   "url": "https://phet.colorado.edu/sims/html/color-vision/1.3.9/color-vision_en.html"
+  },
+  {
+   "id": "concentration",
+   "title": "Concentration",
+   "subjects": [
+    "Chemistry"
+   ],
+   "levels": [
+    "elementary-school",
+    "middle-school",
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "1-5",
+    "6-8",
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 2618208,
+   "sha256": "1ad79d01b248b5bcc4a1ee7ac48f3327786a5e4a2f888010d3a83fb4c109f56c",
+   "file": "concentration.html",
+   "desc": "Watch your solution change color as you mix chemicals with water. Then check molarity with the concentration meter. What are all the ways you can change the concentration of your solution? Switch solutes to compare different chemicals and find out how concentrated you can go before you hit saturatio",
+   "version": "1.8.8",
+   "url": "https://phet.colorado.edu/sims/html/concentration/1.8.8/concentration_en.html"
+  },
+  {
+   "id": "coulombs-law",
+   "title": "Coulomb's Law",
+   "subjects": [
+    "Chemistry",
+    "Physics"
+   ],
+   "levels": [
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 2794346,
+   "sha256": "684a9a9eb3bd3b7f2404597e88622d077cc902790418ceabde850af1e596c07c",
+   "file": "coulombs-law.html",
+   "desc": "Visualize the electrostatic force that two charges exert on each other. Observe how changing the sign and magnitude of the charges and the distance between them affects the electrostatic force.",
+   "version": "1.0.34",
+   "url": "https://phet.colorado.edu/sims/html/coulombs-law/1.0.34/coulombs-law_en.html"
+  },
+  {
+   "id": "curve-fitting",
+   "title": "Curve Fitting",
+   "subjects": [
+    "Maths",
+    "Physics"
+   ],
+   "levels": [
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 2411730,
+   "sha256": "6dd734df9c50ca3727535b3e3451034f5cd9c504287c1ca8ede40581b255c05b",
+   "file": "curve-fitting.html",
+   "desc": "Drag data points and their error bars and watch the best-fit polynomial curve update instantly. You choose the type of fit: linear, quadratic, or cubic. The reduced chi-square statistic shows you when the fit is good. Or you can try to find the best fit by manually adjusting fit parameters.",
+   "version": "1.0.22",
+   "url": "https://phet.colorado.edu/sims/html/curve-fitting/1.0.22/curve-fitting_en.html"
+  },
+  {
+   "id": "density",
+   "title": "Density",
+   "subjects": [
+    "Biology",
+    "Chemistry",
+    "Earth & Space",
+    "Physics"
+   ],
+   "levels": [
+    "elementary-school",
+    "middle-school",
+    "university"
+   ],
+   "classBands": [
+    "1-5",
+    "6-8",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 4843172,
+   "sha256": "35bcee07c70d55613646e13dcc21c9dc97a437294fd3439cc933be56b8fcdc08",
+   "file": "density.html",
+   "desc": "Why do some materials like wood float in water, and others don\u2019t? Interact with blocks of different materials, including a custom option by modifying their mass and volume, to explore the effect on the density and discover the conditions for sinking or floating in water. Play detective to determine ",
+   "version": "1.2.12",
+   "url": "https://phet.colorado.edu/sims/html/density/1.2.12/density_en.html"
+  },
+  {
+   "id": "diffusion",
+   "title": "Diffusion",
+   "subjects": [
+    "Chemistry",
+    "Earth & Space",
+    "Physics"
+   ],
+   "levels": [
+    "middle-school",
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "6-8",
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 2372929,
+   "sha256": "7ebf2e44c9db883fe3c4cc7c849fc78305fb33fd04126235a072bc46677b0801",
+   "file": "diffusion.html",
+   "desc": "Mix two gases to explore diffusion! Experiment with concentration, temperature, mass, and radius and determine how these factors affect the rate of diffusion.",
+   "version": "1.1.9",
+   "url": "https://phet.colorado.edu/sims/html/diffusion/1.1.9/diffusion_en.html"
+  },
+  {
+   "id": "double-wells-and-covalent-bonds",
+   "title": "Double Wells and Covalent Bonds",
+   "subjects": [
+    "Chemistry",
+    "Physics"
+   ],
+   "levels": [
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 2989294,
+   "sha256": "022f6fbb33355ca8907c7646f4d63668bac8b6ab1c840176b3ebf59cc5e5a7b7",
+   "file": "double-wells-and-covalent-bonds.html",
+   "desc": "Explore tunneling splitting in double well potentials. This classic problem describes many physical systems, including covalent bonds, Josephson junctions, and two-state systems such as spin 1/2 particles and ammonia molecules.",
+   "version": "1.0.0",
+   "url": "https://phet.colorado.edu/sims/html/double-wells-and-covalent-bonds/1.0.0/double-wells-and-covalent-bonds_en.html"
+  },
+  {
+   "id": "energy-forms-and-changes",
+   "title": "Energy Forms and Changes",
+   "subjects": [
+    "Chemistry",
+    "Physics"
+   ],
+   "levels": [
+    "elementary-school",
+    "middle-school",
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "1-5",
+    "6-8",
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 3516668,
+   "sha256": "44e51abc216986b651bb7bfb1757c1710c09a79579a224543952914afb80e80c",
+   "file": "energy-forms-and-changes.html",
+   "desc": "Explore how heating and cooling iron, brick, water, and olive oil adds or removes energy. See how energy is transferred between objects. Build your own system, with energy sources, changers, and users. Track and visualize how energy flows and changes through your system.",
+   "version": "1.4.26",
+   "url": "https://phet.colorado.edu/sims/html/energy-forms-and-changes/1.4.26/energy-forms-and-changes_en.html"
+  },
+  {
+   "id": "energy-skate-park",
+   "title": "Energy Skate Park",
+   "subjects": [
+    "Physics"
+   ],
+   "levels": [
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 4897194,
+   "sha256": "e8b38178184dc3a6b109d5a3526987e879e6c90b1e3887b6d1ef4b6743a2a914",
+   "file": "energy-skate-park.html",
+   "desc": "Learn about the conservation of energy at the skate park! Build tracks, ramps, and jumps for the skater. View the skater's kinetic energy, potential energy, and thermal energy as they move along the track. Measure the speed and adjust the friction, gravity, and mass.",
+   "version": "1.6.2",
+   "url": "https://phet.colorado.edu/sims/html/energy-skate-park/1.6.2/energy-skate-park_en.html"
+  },
+  {
+   "id": "energy-skate-park-basics",
+   "title": "Energy Skate Park: Basics",
+   "subjects": [
+    "Physics"
+   ],
+   "levels": [
+    "elementary-school",
+    "middle-school",
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "1-5",
+    "6-8",
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 4942364,
+   "sha256": "bba3a37233880ecc73a771b7c7e7f2543fc084251e75482250185cf0afdfce25",
+   "file": "energy-skate-park-basics.html",
+   "desc": "Learn about conservation of energy with a skater gal! Explore different tracks and view the kinetic energy, potential energy and friction as she moves. Build your own tracks, ramps, and jumps for the skater.",
+   "version": "1.6.2",
+   "url": "https://phet.colorado.edu/sims/html/energy-skate-park-basics/1.6.2/energy-skate-park-basics_en.html"
+  },
+  {
+   "id": "equality-explorer",
+   "title": "Equality Explorer",
+   "subjects": [
+    "Maths"
+   ],
+   "levels": [
+    "middle-school",
+    "high-school"
+   ],
+   "classBands": [
+    "6-8",
+    "9-12"
+   ],
+   "siteEligible": true,
+   "bytes": 2730021,
+   "sha256": "2685b82f31608a8159b1d8513da4a4e4e6b6fa74eb99dc0633bc46f5cb676219",
+   "file": "equality-explorer.html",
+   "desc": "Explore what it means for a mathematical statement to be balanced or unbalanced by interacting with objects on a balance. Discover the rules for keeping it balanced. Collect stars by playing the game!",
+   "version": "1.2.7",
+   "url": "https://phet.colorado.edu/sims/html/equality-explorer/1.2.7/equality-explorer_en.html"
+  },
+  {
+   "id": "equality-explorer-basics",
+   "title": "Equality Explorer: Basics",
+   "subjects": [
+    "Maths"
+   ],
+   "levels": [
+    "elementary-school",
+    "middle-school"
+   ],
+   "classBands": [
+    "1-5",
+    "6-8"
+   ],
+   "siteEligible": true,
+   "bytes": 2567212,
+   "sha256": "989e231f8267caa72f829232fe2d08919a45e58fbd7ca8f168ed494ae28a1b80",
+   "file": "equality-explorer-basics.html",
+   "desc": "Explore what it means for a mathematical statement to be balanced or unbalanced by interacting with objects on a balance. Find all the ways to balance cats and dogs or apples and oranges.",
+   "version": "1.2.7",
+   "url": "https://phet.colorado.edu/sims/html/equality-explorer-basics/1.2.7/equality-explorer-basics_en.html"
+  },
+  {
+   "id": "equality-explorer-two-variables",
+   "title": "Equality Explorer: Two Variables",
+   "subjects": [
+    "Maths"
+   ],
+   "levels": [
+    "middle-school",
+    "high-school"
+   ],
+   "classBands": [
+    "6-8",
+    "9-12"
+   ],
+   "siteEligible": true,
+   "bytes": 2423469,
+   "sha256": "a8c4f6da620fbb947f8cd1fc961c306d81e54c1a1072ea89dfff1a6d538d59ef",
+   "file": "equality-explorer-two-variables.html",
+   "desc": "Explore what it means for a mathematical statement to be balanced or unbalanced by interacting with integers and variables on a balance. Find multiple ways to balance x and y to build a system of equations.",
+   "version": "1.2.7",
+   "url": "https://phet.colorado.edu/sims/html/equality-explorer-two-variables/1.2.7/equality-explorer-two-variables_en.html"
+  },
+  {
+   "id": "expression-exchange",
+   "title": "Expression Exchange",
+   "subjects": [
+    "Maths"
+   ],
+   "levels": [
+    "elementary-school",
+    "middle-school",
+    "high-school"
+   ],
+   "classBands": [
+    "1-5",
+    "6-8",
+    "9-12"
+   ],
+   "siteEligible": true,
+   "bytes": 4481418,
+   "sha256": "e6b703a1975d119c3af94011741476fdc8d03334146715758711516d5dc21cef",
+   "file": "expression-exchange.html",
+   "desc": "Build coin expressions, then exchange them for variable expressions. Simplify and evaluate expressions until you are ready to test your understanding of equivalent expressions in the game!",
+   "version": "1.1.35",
+   "url": "https://phet.colorado.edu/sims/html/expression-exchange/1.1.35/expression-exchange_en.html"
+  },
+  {
+   "id": "faradays-electromagnetic-lab",
+   "title": "Faraday's Electromagnetic Lab",
+   "subjects": [
+    "Physics"
+   ],
+   "levels": [
+    "middle-school",
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "6-8",
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 2860024,
+   "sha256": "c7862daf22a437cb3f757dfbeafb28e25990af8c9f827c34ff38d7c531fcdc93",
+   "file": "faradays-electromagnetic-lab.html",
+   "desc": "Experiment with magnets and coils to learn about Faraday's Law. Measure the direction and magnitude of the magnetic field. Induce a current through the pickup coil to light a bulb and vary magnetic strength, number of loops, and loop area. Explore applications of Faraday\u2019s Law with electromagnets, t",
+   "version": "1.0.9",
+   "url": "https://phet.colorado.edu/sims/html/faradays-electromagnetic-lab/1.0.9/faradays-electromagnetic-lab_en.html"
+  },
+  {
+   "id": "faradays-law",
+   "title": "Faraday's Law",
+   "subjects": [
+    "Physics"
+   ],
+   "levels": [
+    "middle-school",
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "6-8",
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 2213590,
+   "sha256": "a2c435eeac97aa3b64c63d5febff42eca3581ce9877f6233f7494a35853a6c47",
+   "file": "faradays-law.html",
+   "desc": "Investigate Faraday's law and how a changing magnetic flux can produce a flow of electricity!",
+   "version": "1.4.27",
+   "url": "https://phet.colorado.edu/sims/html/faradays-law/1.4.27/faradays-law_en.html"
+  },
+  {
+   "id": "forces-and-motion-basics",
+   "title": "Forces and Motion: Basics",
+   "subjects": [
+    "Physics"
+   ],
+   "levels": [
+    "elementary-school",
+    "middle-school",
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "1-5",
+    "6-8",
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 4847972,
+   "sha256": "207a16c8fbd7f7dc8f4c65b7ac30b47e7ecdf1c0a1c3248faf73c925dabbf194",
+   "file": "forces-and-motion-basics.html",
+   "desc": "Explore the forces at work when pulling against a cart, and pushing a refrigerator, crate, or person. Create an applied force and see how it makes objects move. Change friction and see how it affects the motion of objects.",
+   "version": "2.6.8",
+   "url": "https://phet.colorado.edu/sims/html/forces-and-motion-basics/2.6.8/forces-and-motion-basics_en.html"
+  },
+  {
+   "id": "fourier-making-waves",
+   "title": "Fourier: Making Waves",
+   "subjects": [
+    "Chemistry",
+    "Maths",
+    "Physics"
+   ],
+   "levels": [
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 2610569,
+   "sha256": "b63ee39b99b1a5492918b938cd872c4a6c9da1f598c44febedb088d91432fb7a",
+   "file": "fourier-making-waves.html",
+   "desc": "Add up sines or cosines to make waves of different shapes. Discover how changing the amplitudes of different harmonics changes the sound you hear. Play the Wave Game and combine harmonics to match a target waveform. Construct wave packets and explore the effects of changing the spacing between Fouri",
+   "version": "1.1.7",
+   "url": "https://phet.colorado.edu/sims/html/fourier-making-waves/1.1.7/fourier-making-waves_en.html"
+  },
+  {
+   "id": "fraction-matcher",
+   "title": "Fraction Matcher",
+   "subjects": [
+    "Maths"
+   ],
+   "levels": [
+    "elementary-school",
+    "middle-school",
+    "high-school"
+   ],
+   "classBands": [
+    "1-5",
+    "6-8",
+    "9-12"
+   ],
+   "siteEligible": true,
+   "bytes": 1670227,
+   "sha256": "fa193de102abeba703b08340a9546f706b1246299d8e83a43a0e4e5d971db078",
+   "file": "fraction-matcher.html",
+   "desc": "Match shapes and numbers to earn stars in this fractions game. Challenge yourself on any level you like. Try to collect lots of stars!",
+   "version": "1.2.23",
+   "url": "https://phet.colorado.edu/sims/html/fraction-matcher/1.2.23/fraction-matcher_en.html"
+  },
+  {
+   "id": "fractions-equality",
+   "title": "Fractions: Equality",
+   "subjects": [
+    "Maths"
+   ],
+   "levels": [
+    "elementary-school",
+    "middle-school"
+   ],
+   "classBands": [
+    "1-5",
+    "6-8"
+   ],
+   "siteEligible": true,
+   "bytes": 2427357,
+   "sha256": "8b4df1dc8b584568f19b44ebcabb120f2d2c0b7eecb8242233b95fb198944b06",
+   "file": "fractions-equality.html",
+   "desc": "Build equivalent fractions with different denominators. Match shapes and numbers to earn stars in the game. Challenge yourself on any level you like. Try to collect lots of stars!",
+   "version": "1.1.24",
+   "url": "https://phet.colorado.edu/sims/html/fractions-equality/1.1.24/fractions-equality_en.html"
+  },
+  {
+   "id": "fractions-intro",
+   "title": "Fractions: Intro",
+   "subjects": [
+    "Maths"
+   ],
+   "levels": [
+    "elementary-school",
+    "middle-school"
+   ],
+   "classBands": [
+    "1-5",
+    "6-8"
+   ],
+   "siteEligible": true,
+   "bytes": 2524502,
+   "sha256": "b95a4e1b21012f40eb92cf94739774ccb3bba1b5f59d697f741af1929a02b83f",
+   "file": "fractions-intro.html",
+   "desc": "Explore fractions while you help yourself to 1/3 of a chocolate cake and wash it down with 1/2 a glass of water! Create your own fractions using fun interactive objects. Match shapes and numbers to earn stars in the fractions game. Challenge yourself on any level you like. Try to collect lots of sta",
+   "version": "1.0.35",
+   "url": "https://phet.colorado.edu/sims/html/fractions-intro/1.0.35/fractions-intro_en.html"
+  },
+  {
+   "id": "fractions-mixed-numbers",
+   "title": "Fractions: Mixed Numbers",
+   "subjects": [
+    "Maths"
+   ],
+   "levels": [
+    "elementary-school",
+    "middle-school"
+   ],
+   "classBands": [
+    "1-5",
+    "6-8"
+   ],
+   "siteEligible": true,
+   "bytes": 2515047,
+   "sha256": "4bcb74252b2a0296162dd1f30603b30ca73d6d2ce6d4be8d3ac6392cb98eff71",
+   "file": "fractions-mixed-numbers.html",
+   "desc": "Explore fractions while you help yourself to 1 and 1/2 chocolate cakes and wash it down with 1/3 a glass of water! Create your own fractions using fun interactive objects. Match shapes and numbers to earn stars in the mixed number game. Challenge yourself on any level you like. Try to collect lots o",
+   "version": "1.0.35",
+   "url": "https://phet.colorado.edu/sims/html/fractions-mixed-numbers/1.0.35/fractions-mixed-numbers_en.html"
+  },
+  {
+   "id": "friction",
+   "title": "Friction",
+   "subjects": [
+    "Physics"
+   ],
+   "levels": [
+    "elementary-school",
+    "middle-school",
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "1-5",
+    "6-8",
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 2061106,
+   "sha256": "dc083f43e9098f177096ce19251e85394625e98cebb4542a176d78cd57a998d9",
+   "file": "friction.html",
+   "desc": "Move the Chemistry book and observe what happens.",
+   "version": "1.6.25",
+   "url": "https://phet.colorado.edu/sims/html/friction/1.6.25/friction_en.html"
+  },
+  {
+   "id": "function-builder",
+   "title": "Function Builder",
+   "subjects": [
+    "Maths"
+   ],
+   "levels": [
+    "middle-school",
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "6-8",
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 2255983,
+   "sha256": "5544aada4e7ea6650fe574aad87973e6cb772f511c92047c857ac1b35edda8c6",
+   "file": "function-builder.html",
+   "desc": "Play with functions while you ponder Art History. Explore geometric transformations and transform your thinking about linear functions, then have fun figuring out the mystery functions!",
+   "version": "1.2.20",
+   "url": "https://phet.colorado.edu/sims/html/function-builder/1.2.20/function-builder_en.html"
+  },
+  {
+   "id": "function-builder-basics",
+   "title": "Function Builder: Basics",
+   "subjects": [
+    "Maths"
+   ],
+   "levels": [
+    "elementary-school",
+    "middle-school"
+   ],
+   "classBands": [
+    "1-5",
+    "6-8"
+   ],
+   "siteEligible": true,
+   "bytes": 2210236,
+   "sha256": "4599bdac808d3e35c7d2ae674bcae9da5bd413a7edea06de05506dafee60162e",
+   "file": "function-builder-basics.html",
+   "desc": "Play with functions while you ponder Art History. Look for patterns, then apply what you learned on the Mystery screen!",
+   "version": "1.2.21",
+   "url": "https://phet.colorado.edu/sims/html/function-builder-basics/1.2.21/function-builder-basics_en.html"
+  },
+  {
+   "id": "gas-properties",
+   "title": "Gas Properties",
+   "subjects": [
+    "Chemistry",
+    "Earth & Space",
+    "Physics"
+   ],
+   "levels": [
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 2582300,
+   "sha256": "2584e3548787860acf33450d6d7a93023a5248810a7b10b806222d1b6f08c287",
+   "file": "gas-properties.html",
+   "desc": "Pump gas molecules to a box and see what happens as you change the volume, add or remove heat, and more. Measure the temperature and pressure, and discover how the properties of the gas vary in relation to each other. Examine kinetic energy and speed histograms for light and heavy particles. Explore",
+   "version": "1.1.12",
+   "url": "https://phet.colorado.edu/sims/html/gas-properties/1.1.12/gas-properties_en.html"
+  },
+  {
+   "id": "gases-intro",
+   "title": "Gases Intro",
+   "subjects": [
+    "Chemistry",
+    "Earth & Space",
+    "Physics"
+   ],
+   "levels": [
+    "elementary-school",
+    "middle-school"
+   ],
+   "classBands": [
+    "1-5",
+    "6-8"
+   ],
+   "siteEligible": true,
+   "bytes": 2517541,
+   "sha256": "0a497cfa6da84a5ef795cc7fbbf2f65ab6477b539d85ea4bb9feed1faf00d009",
+   "file": "gases-intro.html",
+   "desc": "Pump gas molecules to a box and see what happens as you change the volume, add or remove heat, and more. Measure the temperature and pressure, and discover how the properties of the gas vary in relation to each other.",
+   "version": "1.1.9",
+   "url": "https://phet.colorado.edu/sims/html/gases-intro/1.1.9/gases-intro_en.html"
+  },
+  {
+   "id": "gene-expression-essentials",
+   "title": "Gene Expression Essentials",
+   "subjects": [
+    "Biology"
+   ],
+   "levels": [
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 5016812,
+   "sha256": "8b3713a95ac0d867d033a518e3820771b184b4805e9ba7d33dde817f96583ba7",
+   "file": "gene-expression-essentials.html",
+   "desc": "Express yourself through your genes! See if you can generate and collect three types of protein, then move on to explore the factors that affect protein synthesis in a cell.",
+   "version": "1.0.38",
+   "url": "https://phet.colorado.edu/sims/html/gene-expression-essentials/1.0.38/gene-expression-essentials_en.html"
+  },
+  {
+   "id": "generator",
+   "title": "Generator",
+   "subjects": [
+    "Physics"
+   ],
+   "levels": [
+    "middle-school",
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "6-8",
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 2822272,
+   "sha256": "7c02a199304f7c7b00027560ab4a39b402857d54b8aef73c3e5bcf57a1f3422d",
+   "file": "generator.html",
+   "desc": "Generate electricity with a spinning bar magnet. Explore the underlying physics of a generator and discover how to maximize the brightness of a light bulb.",
+   "version": "1.0.9",
+   "url": "https://phet.colorado.edu/sims/html/generator/1.0.9/generator_en.html"
+  },
+  {
+   "id": "geometric-optics",
+   "title": "Geometric Optics",
+   "subjects": [
+    "Physics"
+   ],
+   "levels": [
+    "middle-school",
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "6-8",
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 2332575,
+   "sha256": "0e1c514cbad75ff736715134ebcaadb8194a85b2d783951759063a86b3f6345c",
+   "file": "geometric-optics.html",
+   "desc": "How does a lens or mirror form an image? See how light rays are refracted by a lens or reflected by a mirror. Observe how the image changes when you adjust the focal length of the lens, move the object, or move the screen.",
+   "version": "1.3.18",
+   "url": "https://phet.colorado.edu/sims/html/geometric-optics/1.3.18/geometric-optics_en.html"
+  },
+  {
+   "id": "geometric-optics-basics",
+   "title": "Geometric Optics: Basics",
+   "subjects": [
+    "Physics"
+   ],
+   "levels": [
+    "elementary-school",
+    "middle-school",
+    "high-school"
+   ],
+   "classBands": [
+    "1-5",
+    "6-8",
+    "9-12"
+   ],
+   "siteEligible": true,
+   "bytes": 2333525,
+   "sha256": "1491c287b71901d30d2ad13d8b9759af9b7ccd1abb5bba5cc06e6537e007f627",
+   "file": "geometric-optics-basics.html",
+   "desc": "How does a lens or mirror form an image? See how light rays are refracted by a lens or reflected by a mirror. Observe how the image changes when you adjust the focal length, move the object, or move the screen.",
+   "version": "1.3.18",
+   "url": "https://phet.colorado.edu/sims/html/geometric-optics-basics/1.3.18/geometric-optics-basics_en.html"
+  },
+  {
+   "id": "graphing-lines",
+   "title": "Graphing Lines",
+   "subjects": [
+    "Maths"
+   ],
+   "levels": [
+    "middle-school",
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "6-8",
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 2686837,
+   "sha256": "6ea547c2765c77cfe97fb32d18695f15a35b89502bb5404b353db0926c2fdbfd",
+   "file": "graphing-lines.html",
+   "desc": "Explore the world of lines. Investigate the relationships between linear equations, slope, and graphs of lines. Challenge yourself in the line game!",
+   "version": "1.4.10",
+   "url": "https://phet.colorado.edu/sims/html/graphing-lines/1.4.10/graphing-lines_en.html"
+  },
+  {
+   "id": "graphing-quadratics",
+   "title": "Graphing Quadratics",
+   "subjects": [
+    "Maths"
+   ],
+   "levels": [
+    "middle-school",
+    "high-school"
+   ],
+   "classBands": [
+    "6-8",
+    "9-12"
+   ],
+   "siteEligible": true,
+   "bytes": 2507582,
+   "sha256": "44677543416cccd0986bfb2f21a08b8fb804062ec452000f83b2b204d244b0d7",
+   "file": "graphing-quadratics.html",
+   "desc": "Discover how changing coefficients changes the shape of a curve. View the graphs of individual terms (e.g. y=bx) to see how they add to generate the polynomial curve. Generate definitions for vertex, roots, and axis of symmetry. Compare different forms of a quadratic function. Define a curve by its ",
+   "version": "1.4.6",
+   "url": "https://phet.colorado.edu/sims/html/graphing-quadratics/1.4.6/graphing-quadratics_en.html"
+  },
+  {
+   "id": "graphing-slope-intercept",
+   "title": "Graphing Slope-Intercept",
+   "subjects": [
+    "Maths"
+   ],
+   "levels": [
+    "middle-school",
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "6-8",
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 2639814,
+   "sha256": "078fe332c83dd223d27016182c72c36b9496631afec94f14c270ce69e17c17ab",
+   "file": "graphing-slope-intercept.html",
+   "desc": "Explore slope-intercept form of a line. Connect the slope and y-intercept to the equation of the line. Challenge yourself in the line game!",
+   "version": "1.2.10",
+   "url": "https://phet.colorado.edu/sims/html/graphing-slope-intercept/1.2.10/graphing-slope-intercept_en.html"
+  },
+  {
+   "id": "gravity-force-lab",
+   "title": "Gravity Force Lab",
+   "subjects": [
+    "Earth & Space",
+    "Physics"
+   ],
+   "levels": [
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 3115360,
+   "sha256": "aefa96219cc8e990c049a95dc1180be1fa8012072428882de5283f5702477c2c",
+   "file": "gravity-force-lab.html",
+   "desc": "Visualize the gravitational force that two objects exert on each other. Adjust properties of the objects to see how changing the properties affects the gravitational attraction.",
+   "version": "2.2.27",
+   "url": "https://phet.colorado.edu/sims/html/gravity-force-lab/2.2.27/gravity-force-lab_en.html"
+  },
+  {
+   "id": "gravity-force-lab-basics",
+   "title": "Gravity Force Lab: Basics",
+   "subjects": [
+    "Earth & Space",
+    "Physics"
+   ],
+   "levels": [
+    "elementary-school",
+    "middle-school"
+   ],
+   "classBands": [
+    "1-5",
+    "6-8"
+   ],
+   "siteEligible": true,
+   "bytes": 2850377,
+   "sha256": "466573fe5e37a7cd56f7533d160cb2829e38c218d687572280fd864517b03ce7",
+   "file": "gravity-force-lab-basics.html",
+   "desc": "Visualize the gravitational force that two objects exert on each other. Discover the factors that affect gravitational attraction, and determine how adjusting these factors will change the gravitational force.",
+   "version": "1.1.29",
+   "url": "https://phet.colorado.edu/sims/html/gravity-force-lab-basics/1.1.29/gravity-force-lab-basics_en.html"
+  },
+  {
+   "id": "gravity-and-orbits",
+   "title": "Gravity and Orbits",
+   "subjects": [
+    "Earth & Space",
+    "Physics"
+   ],
+   "levels": [
+    "elementary-school",
+    "middle-school",
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "1-5",
+    "6-8",
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 3431277,
+   "sha256": "fa9388a1a66101f3932915075009fca5d65f77b261feaf445feb81081ad84c1b",
+   "file": "gravity-and-orbits.html",
+   "desc": "Move the sun, earth, moon and space station to see how it affects their gravitational forces and orbital paths. Visualize the sizes and distances between different heavenly bodies, and turn off gravity to see what would happen without it!",
+   "version": "1.6.30",
+   "url": "https://phet.colorado.edu/sims/html/gravity-and-orbits/1.6.30/gravity-and-orbits_en.html"
+  },
+  {
+   "id": "greenhouse-effect",
+   "title": "Greenhouse Effect",
+   "subjects": [
+    "Earth & Space"
+   ],
+   "levels": [
+    "elementary-school",
+    "middle-school",
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "1-5",
+    "6-8",
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 3671698,
+   "sha256": "c7c80d5d5bac18ac4f6b614b36b3b40d4e69a5d0400a2f0cdcd1abc5d247b2f6",
+   "file": "greenhouse-effect.html",
+   "desc": "How do greenhouse gases affect the climate? Explore the atmosphere during the ice age and today. What happens when you add clouds? Change the greenhouse gas concentration and see how the temperature changes.",
+   "version": "1.3.15",
+   "url": "https://phet.colorado.edu/sims/html/greenhouse-effect/1.3.15/greenhouse-effect_en.html"
+  },
+  {
+   "id": "hookes-law",
+   "title": "Hooke's Law",
+   "subjects": [
+    "Physics"
+   ],
+   "levels": [
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 2424295,
+   "sha256": "f2f8aa7da286ca0a0fe0ad5d866562411a7ccbfa6743e29373ae4579ae7c7e3b",
+   "file": "hookes-law.html",
+   "desc": "Stretch and compress springs to explore the relationships between force, spring constant, displacement, and potential energy! Investigate what happens when two springs are connected in series and parallel.",
+   "version": "1.2.6",
+   "url": "https://phet.colorado.edu/sims/html/hookes-law/1.2.6/hookes-law_en.html"
+  },
+  {
+   "id": "isotopes-and-atomic-mass",
+   "title": "Isotopes and Atomic Mass",
+   "subjects": [
+    "Chemistry"
+   ],
+   "levels": [
+    "middle-school",
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "6-8",
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 2833046,
+   "sha256": "4ded7c208a81b77d7f075ee0cfdc70bd3777a6c99ca588248796dc5774f4c319",
+   "file": "isotopes-and-atomic-mass.html",
+   "desc": "Are all atoms of an element the same? How can you tell one isotope from another? Use the sim to learn about isotopes and how abundance relates to the average atomic mass of an element.",
+   "version": "1.2.3",
+   "url": "https://phet.colorado.edu/sims/html/isotopes-and-atomic-mass/1.2.3/isotopes-and-atomic-mass_en.html"
+  },
+  {
+   "id": "john-travoltage",
+   "title": "John Travoltage",
+   "subjects": [
+    "Physics"
+   ],
+   "levels": [
+    "elementary-school",
+    "middle-school",
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "1-5",
+    "6-8",
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 1901272,
+   "sha256": "43dee2d79b0bdf0db488042c5500fe51fd605f7bd37199487d59cba5094f2e57",
+   "file": "john-travoltage.html",
+   "desc": "Play with John\u2019s foot and arm to explore when he gets a shock!",
+   "version": "1.6.28",
+   "url": "https://phet.colorado.edu/sims/html/john-travoltage/1.6.28/john-travoltage_en.html"
+  },
+  {
+   "id": "keplers-laws",
+   "title": "Kepler's Laws",
+   "subjects": [
+    "Earth & Space",
+    "Maths",
+    "Physics"
+   ],
+   "levels": [
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 4860202,
+   "sha256": "060178d0513024d57abfbccbeb8cb6c307b1b389c8ab5df454a4ec16aff4b641",
+   "file": "keplers-laws.html",
+   "desc": "Interact with the variables to discover how planetary objects moves in elliptical orbits, and the other characteristics of these orbits described by the three Kepler\u2019s Laws. Connect Astronomy with Math, by experimenting with ellipses, areas, and graphs.",
+   "version": "1.2.14",
+   "url": "https://phet.colorado.edu/sims/html/keplers-laws/1.2.14/keplers-laws_en.html"
+  },
+  {
+   "id": "least-squares-regression",
+   "title": "Least-Squares Regression",
+   "subjects": [
+    "Maths"
+   ],
+   "levels": [
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 2347703,
+   "sha256": "5305d8d4b4dd207fe00c2c0e940a79b8346045f5b7ed1820fe9aec5626f9370a",
+   "file": "least-squares-regression.html",
+   "desc": "Create your own scatter plot or use real-world data and try to fit a line to it! Explore how individual data points affect the correlation coefficient and best-fit line.",
+   "version": "1.2.7",
+   "url": "https://phet.colorado.edu/sims/html/least-squares-regression/1.2.7/least-squares-regression_en.html"
+  },
+  {
+   "id": "magnet-and-compass",
+   "title": "Magnet and Compass",
+   "subjects": [
+    "Earth & Space",
+    "Physics"
+   ],
+   "levels": [
+    "elementary-school",
+    "middle-school",
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "1-5",
+    "6-8",
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 2663092,
+   "sha256": "67fbdd119291b0b07c954f2a7aaa8768d49c022ca04e0ec68f4086a2e2b8e0ed",
+   "file": "magnet-and-compass.html",
+   "desc": "Explore the interactions between a compass and bar magnet. Relate the Earth\u2019s magnetic field to a bar magnet. Vary the magnet's strength, and see how things change both inside and outside. Measure the direction and magnitude of the magnetic field.",
+   "version": "1.0.9",
+   "url": "https://phet.colorado.edu/sims/html/magnet-and-compass/1.0.9/magnet-and-compass_en.html"
+  },
+  {
+   "id": "magnets-and-electromagnets",
+   "title": "Magnets and Electromagnets",
+   "subjects": [
+    "Physics"
+   ],
+   "levels": [
+    "elementary-school",
+    "middle-school",
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "1-5",
+    "6-8",
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 2703414,
+   "sha256": "70a1e58711434309f7e9e5488d17f7bbe00c48f768753a883a313c924cdf6c21",
+   "file": "magnets-and-electromagnets.html",
+   "desc": "Explore the interactions between a compass and bar magnet. Discover how you can use a battery and coil to make an electromagnet. Explore the ways to change the magnetic field, and measure its direction and magnitude around the magnet.",
+   "version": "1.0.9",
+   "url": "https://phet.colorado.edu/sims/html/magnets-and-electromagnets/1.0.9/magnets-and-electromagnets_en.html"
+  },
+  {
+   "id": "make-a-ten",
+   "title": "Make a Ten",
+   "subjects": [
+    "Maths"
+   ],
+   "levels": [
+    "elementary-school"
+   ],
+   "classBands": [
+    "1-5"
+   ],
+   "siteEligible": false,
+   "bytes": 3362033,
+   "sha256": "d8688d562c8d1179bf57a5f2dea482ea5724fcacda67baa7890ed243b02d82df",
+   "file": "make-a-ten.html",
+   "desc": "Add numbers by making tens. Break apart and combine numbers while focusing on place value. Use the adding screen to add any two numbers. Use the game screen to apply your make-a-ten strategies!",
+   "version": "1.1.2",
+   "url": "https://phet.colorado.edu/sims/html/make-a-ten/1.1.2/make-a-ten_en.html"
+  },
+  {
+   "id": "masses-and-springs",
+   "title": "Masses and Springs",
+   "subjects": [
+    "Maths",
+    "Physics"
+   ],
+   "levels": [
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 1583402,
+   "sha256": "4c870d2f669a1bf7ddfc7626fe3a0449e25ec166caac9fc7f27d708522a81cb4",
+   "file": "masses-and-springs.html",
+   "desc": "Hang masses from springs and adjust the spring constant and damping. Transport the lab to different planets, or slow down time. Observe the forces and energy in the system in real-time, and measure the period using the stopwatch.",
+   "version": "1.0.31",
+   "url": "https://phet.colorado.edu/sims/html/masses-and-springs/1.0.31/masses-and-springs_en.html"
+  },
+  {
+   "id": "masses-and-springs-basics",
+   "title": "Masses and Springs: Basics",
+   "subjects": [
+    "Physics"
+   ],
+   "levels": [
+    "elementary-school",
+    "middle-school"
+   ],
+   "classBands": [
+    "1-5",
+    "6-8"
+   ],
+   "siteEligible": true,
+   "bytes": 1757813,
+   "sha256": "3535581364e71a7c4d854b4c77632d44f431d1124bdc580d78cf1273c3d1a09a",
+   "file": "masses-and-springs-basics.html",
+   "desc": "Hang masses from springs and discover how they stretch and oscillate. Compare two mass-spring systems, and experiment with spring constant. Transport the lab to different planets, slow down time, and observe the velocity and acceleration throughout the oscillation.",
+   "version": "1.0.30",
+   "url": "https://phet.colorado.edu/sims/html/masses-and-springs-basics/1.0.30/masses-and-springs-basics_en.html"
+  },
+  {
+   "id": "mean-share-and-balance",
+   "title": "Mean: Share and Balance",
+   "subjects": [
+    "Maths"
+   ],
+   "levels": [
+    "middle-school"
+   ],
+   "classBands": [
+    "6-8"
+   ],
+   "siteEligible": true,
+   "bytes": 4827070,
+   "sha256": "14cfefb17a59dcd9fa987509077638bf510bf1bb423ecda43c2c7c5eee4085cc",
+   "file": "mean-share-and-balance.html",
+   "desc": "Explore the mean by leveling cups of water, distributing candy bars, fairly sharing apples, and finding the balance point of a beam. Build a data set with a target mean. Challenge yourself to predict the mean before revealing it.",
+   "version": "1.1.11",
+   "url": "https://phet.colorado.edu/sims/html/mean-share-and-balance/1.1.11/mean-share-and-balance_en.html"
+  },
+  {
+   "id": "membrane-transport",
+   "title": "Membrane Transport",
+   "subjects": [
+    "Biology",
+    "Chemistry"
+   ],
+   "levels": [
+    "middle-school",
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "6-8",
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 3344562,
+   "sha256": "a3172a770516fb1cfdb14f693925275d201d4c935082d30d6ce92968269f4e93",
+   "file": "membrane-transport.html",
+   "desc": "Add different biological solutes to either side of a cell membrane and observe their behavior based on solute properties and concentrations. Add transport proteins and uncover some of the common mechanisms for transporting solutes across a cell membrane.",
+   "version": "1.0.8",
+   "url": "https://phet.colorado.edu/sims/html/membrane-transport/1.0.8/membrane-transport_en.html"
+  },
+  {
+   "id": "models-of-the-hydrogen-atom",
+   "title": "Models of the Hydrogen Atom",
+   "subjects": [
+    "Chemistry",
+    "Physics"
+   ],
+   "levels": [
+    "middle-school",
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "6-8",
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 3305092,
+   "sha256": "6d51f153445a26560e64856e3b89e66e6fc5ecc5dfdf7a7f4a992f2feb7f24d8",
+   "file": "models-of-the-hydrogen-atom.html",
+   "desc": "This simulation is designed for undergraduate level students who are studying atomic structure.  The simulation could also be used by high school students in advanced level physical science courses.",
+   "version": "1.0.11",
+   "url": "https://phet.colorado.edu/sims/html/models-of-the-hydrogen-atom/1.0.11/models-of-the-hydrogen-atom_en.html"
+  },
+  {
+   "id": "molarity",
+   "title": "Molarity",
+   "subjects": [
+    "Chemistry"
+   ],
+   "levels": [
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 1884786,
+   "sha256": "358e93426a6ef4b93f39d731c3e8c775a2fd1acbcd7caee7a63819b7409e3060",
+   "file": "molarity.html",
+   "desc": "What determines the concentration of a solution? Learn about the relationships between moles, liters, and molarity by adjusting the amount of solute and solution volume. Change solutes to compare different chemical compounds in water.",
+   "version": "1.5.26",
+   "url": "https://phet.colorado.edu/sims/html/molarity/1.5.26/molarity_en.html"
+  },
+  {
+   "id": "molecule-polarity",
+   "title": "Molecule Polarity",
+   "subjects": [
+    "Biology",
+    "Chemistry"
+   ],
+   "levels": [
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 4058590,
+   "sha256": "5bfeb1094f26b38e7983745c53d12e4d2b3f6cb50ced03e494b0b3d179b2f995",
+   "file": "molecule-polarity.html",
+   "desc": "When is a molecule polar? Change the electronegativity of atoms in a molecule to see how it affects polarity. See how the molecule behaves in an electric field. Change the bond angle to see how shape affects polarity.",
+   "version": "2.0.5",
+   "url": "https://phet.colorado.edu/sims/html/molecule-polarity/2.0.5/molecule-polarity_en.html"
+  },
+  {
+   "id": "molecule-shapes",
+   "title": "Molecule Shapes",
+   "subjects": [
+    "Chemistry"
+   ],
+   "levels": [
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 2619351,
+   "sha256": "12f618a9cf64da6f3e84b2735a30219c6c79f8d4d9ebf257a6b49b9241a560c2",
+   "file": "molecule-shapes.html",
+   "desc": "Explore molecule shapes by building molecules in 3D! How does molecule shape change with different numbers of bonds and electron pairs? Find out by adding single, double or triple bonds and lone pairs to the central atom. Then, compare the model to real molecules!",
+   "version": "1.6.21",
+   "url": "https://phet.colorado.edu/sims/html/molecule-shapes/1.6.21/molecule-shapes_en.html"
+  },
+  {
+   "id": "molecule-shapes-basics",
+   "title": "Molecule Shapes: Basics",
+   "subjects": [
+    "Chemistry"
+   ],
+   "levels": [
+    "middle-school",
+    "high-school"
+   ],
+   "classBands": [
+    "6-8",
+    "9-12"
+   ],
+   "siteEligible": true,
+   "bytes": 2618792,
+   "sha256": "2ca099674fc547eb8580b96f38d9d127472a0fd40f1138707d40c22b6ce4a805",
+   "file": "molecule-shapes-basics.html",
+   "desc": "Explore molecule shapes by building molecules in 3D! Find out how a molecule's shape changes as you add atoms to a molecule.",
+   "version": "1.6.21",
+   "url": "https://phet.colorado.edu/sims/html/molecule-shapes-basics/1.6.21/molecule-shapes-basics_en.html"
+  },
+  {
+   "id": "molecules-and-light",
+   "title": "Molecules and Light",
+   "subjects": [
+    "Chemistry",
+    "Earth & Space",
+    "Physics"
+   ],
+   "levels": [
+    "middle-school",
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "6-8",
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 2811543,
+   "sha256": "9b62e30e6713e08172a0a89a446eeaad1d77b507a446308789360140aa69f818",
+   "file": "molecules-and-light.html",
+   "desc": "Turn light source on to explore. Observe what happens in the observation window as you set up different combinations of light source and molecule. Note this simulation is the first to support our pan and zoom feature, so zoom in for a closer look, if you need to.",
+   "version": "1.5.35",
+   "url": "https://phet.colorado.edu/sims/html/molecules-and-light/1.5.35/molecules-and-light_en.html"
+  },
+  {
+   "id": "my-solar-system",
+   "title": "My Solar System",
+   "subjects": [
+    "Earth & Space",
+    "Physics"
+   ],
+   "levels": [
+    "elementary-school",
+    "middle-school",
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "1-5",
+    "6-8",
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 4122706,
+   "sha256": "06036fb37f19c4f7ad5c0d7667b057058264402d1a88e7495343380f1e742052",
+   "file": "my-solar-system.html",
+   "desc": "Build your own system of heavenly bodies and watch the gravitational ballet. With this orbit simulator, you can set initial positions, velocities, and masses of 2, 3, or 4 bodies, and then see them orbit each other.",
+   "version": "1.3.18",
+   "url": "https://phet.colorado.edu/sims/html/my-solar-system/1.3.18/my-solar-system_en.html"
+  },
+  {
+   "id": "natural-selection",
+   "title": "Natural Selection",
+   "subjects": [
+    "Biology"
+   ],
+   "levels": [
+    "elementary-school",
+    "middle-school",
+    "high-school"
+   ],
+   "classBands": [
+    "1-5",
+    "6-8",
+    "9-12"
+   ],
+   "siteEligible": true,
+   "bytes": 3614825,
+   "sha256": "6e2ec86a53cb57242c90f27ed5c94fa354ae9e825820b44fd322b5ede5d56294",
+   "file": "natural-selection.html",
+   "desc": "Explore how organisms with different traits survive various selection agents within the environment.",
+   "version": "1.6.0",
+   "url": "https://phet.colorado.edu/sims/html/natural-selection/1.6.0/natural-selection_en.html"
+  },
+  {
+   "id": "neuron",
+   "title": "Neuron",
+   "subjects": [
+    "Biology"
+   ],
+   "levels": [
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 1117917,
+   "sha256": "a76961b33fabf83341387bc50f2af5eecd56445227ff4c6d913d6feb0707419a",
+   "file": "neuron.html",
+   "desc": "Stimulate a neuron and monitor what happens. Pause, rewind, and move forward in time in order to observe the ions as they move across the neuron membrane.",
+   "version": "1.1.38",
+   "url": "https://phet.colorado.edu/sims/html/neuron/1.1.38/neuron_en.html"
+  },
+  {
+   "id": "number-compare",
+   "title": "Number Compare",
+   "subjects": [
+    "Maths"
+   ],
+   "levels": [
+    "elementary-school"
+   ],
+   "classBands": [
+    "1-5"
+   ],
+   "siteEligible": false,
+   "bytes": 2508059,
+   "sha256": "45b5d4735754565fe78c77d0b5b65c72afb388324bf4c05a85a1e497763418fc",
+   "file": "number-compare.html",
+   "desc": "Compare numbers represented as numerals, objects, groups, and ten frames. Use a sentence, number line, or stacked units to determine the larger group. Hear the comparison spoken aloud in two different languages.",
+   "version": "1.0.15",
+   "url": "https://phet.colorado.edu/sims/html/number-compare/1.0.15/number-compare_en.html"
+  },
+  {
+   "id": "number-line-distance",
+   "title": "Number Line: Distance",
+   "subjects": [
+    "Maths"
+   ],
+   "levels": [
+    "middle-school"
+   ],
+   "classBands": [
+    "6-8"
+   ],
+   "siteEligible": true,
+   "bytes": 4263195,
+   "sha256": "b0093571eaa94a71efafe2b1b9795620504fb9ff13e3be52a72fa2f8b6604df7",
+   "file": "number-line-distance.html",
+   "desc": "Subtraction is more than an operation- it is also the distance between two numbers! Explore the distance between a person and house, a bird and a fish, and the difference in temperature between two locations. Compare absolute distance and directed distance, and strengthen your number line muscles.",
+   "version": "1.1.13",
+   "url": "https://phet.colorado.edu/sims/html/number-line-distance/1.1.13/number-line-distance_en.html"
+  },
+  {
+   "id": "number-line-integers",
+   "title": "Number Line: Integers",
+   "subjects": [
+    "Maths"
+   ],
+   "levels": [
+    "elementary-school",
+    "middle-school"
+   ],
+   "classBands": [
+    "1-5",
+    "6-8"
+   ],
+   "siteEligible": true,
+   "bytes": 5465841,
+   "sha256": "a1c1bb7bda9e6c4ea6acffb41cd2eabcf60fd76572c84993704bc1fa3add4a2a",
+   "file": "number-line-integers.html",
+   "desc": "What do elevation, account balances, and temperature have in common? They can all be represented on a number line. Compare integers on a number line and in an inequality statement. Discover the meaning of absolute value.",
+   "version": "1.2.14",
+   "url": "https://phet.colorado.edu/sims/html/number-line-integers/1.2.14/number-line-integers_en.html"
+  },
+  {
+   "id": "number-line-operations",
+   "title": "Number Line: Operations",
+   "subjects": [
+    "Maths"
+   ],
+   "levels": [
+    "middle-school"
+   ],
+   "classBands": [
+    "6-8"
+   ],
+   "siteEligible": true,
+   "bytes": 3059840,
+   "sha256": "192c148e2da5788fe00a62fa1da4319d6a061c635305e86dd8d791fe11e189fb",
+   "file": "number-line-operations.html",
+   "desc": "Explore operations with integers using an authentic context of net worth, then generalize with a number line. Experiment with adding and subtracting both positives and negatives, and make predictions about whether the total will be positive or negative.",
+   "version": "1.1.12",
+   "url": "https://phet.colorado.edu/sims/html/number-line-operations/1.1.12/number-line-operations_en.html"
+  },
+  {
+   "id": "number-pairs",
+   "title": "Number Pairs",
+   "subjects": [
+    "Maths"
+   ],
+   "levels": [
+    "elementary-school"
+   ],
+   "classBands": [
+    "1-5"
+   ],
+   "siteEligible": false,
+   "bytes": 3022483,
+   "sha256": "82795cba21104896983900c3055c170927e06a739e21e3db9a21f3f2bd5fa860",
+   "file": "number-pairs.html",
+   "desc": "Create number pairs to compose, decompose, and add numbers from 0-20 in multiple contexts. Play with magic beads and kittens that can change color! Add numbers on a number line!",
+   "version": "2.0.6",
+   "url": "https://phet.colorado.edu/sims/html/number-pairs/2.0.6/number-pairs_en.html"
+  },
+  {
+   "id": "number-play",
+   "title": "Number Play",
+   "subjects": [
+    "Maths"
+   ],
+   "levels": [
+    "elementary-school"
+   ],
+   "classBands": [
+    "1-5"
+   ],
+   "siteEligible": false,
+   "bytes": 2884246,
+   "sha256": "c9daf42d6c1b7a8c011f641c3d5d0048a00c2c3976a88d771c9cfd4473fbb109",
+   "file": "number-play.html",
+   "desc": "Play with counting and cardinality. Compare representations, including word, numeral, ten frame, and objects. Hear the number spoken aloud in two different languages. Challenge yourself to subitize numbers up to ten!",
+   "version": "1.1.15",
+   "url": "https://phet.colorado.edu/sims/html/number-play/1.1.15/number-play_en.html"
+  },
+  {
+   "id": "ohms-law",
+   "title": "Ohm's Law",
+   "subjects": [
+    "Maths",
+    "Physics"
+   ],
+   "levels": [
+    "middle-school",
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "6-8",
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 1585251,
+   "sha256": "810ed61d50dc23d736c95efab3e9cb15ac28c5f1fc42ad56e164639127a31866",
+   "file": "ohms-law.html",
+   "desc": "See how the equation form of Ohm's law relates to a simple circuit. Adjust the voltage and resistance, and see the current change according to Ohm's law.",
+   "version": "1.4.33",
+   "url": "https://phet.colorado.edu/sims/html/ohms-law/1.4.33/ohms-law_en.html"
+  },
+  {
+   "id": "particle-in-a-box",
+   "title": "Particle in a Box",
+   "subjects": [
+    "Chemistry",
+    "Physics"
+   ],
+   "levels": [
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 3002341,
+   "sha256": "24833c7ce5dcde9922fd8cc59ec9a1ae51986b5cc23dd2f497ede8812dc71bdd",
+   "file": "particle-in-a-box.html",
+   "desc": "Explore the properties of quantum \"particles\" bound in an infinite square potential well. Explore how the width of the potential well affects the energy levels and wave functions of bound states and how superposition states evolve in time.",
+   "version": "1.0.0",
+   "url": "https://phet.colorado.edu/sims/html/particle-in-a-box/1.0.0/particle-in-a-box_en.html"
+  },
+  {
+   "id": "pendulum-lab",
+   "title": "Pendulum Lab",
+   "subjects": [
+    "Maths",
+    "Physics"
+   ],
+   "levels": [
+    "elementary-school",
+    "middle-school",
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "1-5",
+    "6-8",
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 3806045,
+   "sha256": "9404a0b2f118770c98f000ae4a52eb4d586c075d7aefe9f1c23d5bc00dc0d482",
+   "file": "pendulum-lab.html",
+   "desc": "Play with one or two pendulums and discover how the period of a simple pendulum depends on the length of the string, the mass of the pendulum bob, the strength of gravity, and the amplitude of the swing. Observe the energy in the system in real-time, and vary the amount of friction. Measure the peri",
+   "version": "1.0.37",
+   "url": "https://phet.colorado.edu/sims/html/pendulum-lab/1.0.37/pendulum-lab_en.html"
+  },
+  {
+   "id": "photoelectric-effect",
+   "title": "Photoelectric Effect",
+   "subjects": [
+    "Chemistry",
+    "Physics"
+   ],
+   "levels": [
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 2872083,
+   "sha256": "7560088401f16120c6e93b78878ab1aa6cbc7d51473f782fe5ea3e1e5c1cc4d3",
+   "file": "photoelectric-effect.html",
+   "desc": "See how light knocks electrons off a metal target, and recreate the experiment that spawned the field of quantum mechanics.",
+   "version": "1.0.0",
+   "url": "https://phet.colorado.edu/sims/html/photoelectric-effect/1.0.0/photoelectric-effect_en.html"
+  },
+  {
+   "id": "plinko-probability",
+   "title": "Plinko Probability",
+   "subjects": [
+    "Maths",
+    "Physics"
+   ],
+   "levels": [
+    "middle-school",
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "6-8",
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 3686635,
+   "sha256": "82112f9fc732b5c62a838662153567ed0b05aeba09b318de8c15ea25751dc4c9",
+   "file": "plinko-probability.html",
+   "desc": "Drop balls through a triangular grid of pegs and see them accumulate in containers. Switch to a histogram view and compare the distribution of balls to an ideal binomial distribution. Adjust the binary probability and develop your knowledge of statistics!",
+   "version": "1.1.38",
+   "url": "https://phet.colorado.edu/sims/html/plinko-probability/1.1.38/plinko-probability_en.html"
+  },
+  {
+   "id": "projectile-data-lab",
+   "title": "Projectile Data Lab",
+   "subjects": [
+    "Maths",
+    "Physics"
+   ],
+   "levels": [
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 3030541,
+   "sha256": "7642a383b702437ad484f91860e794eaa48cd595bf419458e53dbb33f23fc70d",
+   "file": "projectile-data-lab.html",
+   "desc": "The Projectile Data Lab simulation allows students to engage in hands-on data collection and analysis through the context of projectile motion.",
+   "version": "1.0.14",
+   "url": "https://phet.colorado.edu/sims/html/projectile-data-lab/1.0.14/projectile-data-lab_en.html"
+  },
+  {
+   "id": "projectile-motion",
+   "title": "Projectile Motion",
+   "subjects": [
+    "Maths",
+    "Physics"
+   ],
+   "levels": [
+    "elementary-school",
+    "middle-school",
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "1-5",
+    "6-8",
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 4376193,
+   "sha256": "45416992fde5aeb57caadedd665148ff328e23a476112e871c945f2fbf733c82",
+   "file": "projectile-motion.html",
+   "desc": "Blast a car out of a cannon, and challenge yourself to hit a target! Learn about projectile motion by firing various objects. Set parameters such as angle, initial speed, and mass. Explore vector representations, and add air resistance to investigate the factors that influence drag.",
+   "version": "1.0.36",
+   "url": "https://phet.colorado.edu/sims/html/projectile-motion/1.0.36/projectile-motion_en.html"
+  },
+  {
+   "id": "projectile-sampling-distributions",
+   "title": "Projectile Sampling Distributions",
+   "subjects": [
+    "Maths"
+   ],
+   "levels": [
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 2842793,
+   "sha256": "a8da9413341b45a519c6780837c8edd43da925c2bcdf1d52113c4b69470546a3",
+   "file": "projectile-sampling-distributions.html",
+   "desc": "Engage in hands-on data collection and analysis through the rich context of launching projectiles. Explore how different launch parameters create a variety of distributions as you watch the Central Limit Theorem come to life!",
+   "version": "1.0.15",
+   "url": "https://phet.colorado.edu/sims/html/projectile-sampling-distributions/1.0.15/projectile-sampling-distributions_en.html"
+  },
+  {
+   "id": "proportion-playground",
+   "title": "Proportion Playground",
+   "subjects": [
+    "Maths"
+   ],
+   "levels": [
+    "elementary-school",
+    "middle-school"
+   ],
+   "classBands": [
+    "1-5",
+    "6-8"
+   ],
+   "siteEligible": true,
+   "bytes": 3861544,
+   "sha256": "0248813a3f9e558e1a968176211d6a3e49a38031197f79bd8e469d3d6b5bc7f5",
+   "file": "proportion-playground.html",
+   "desc": "Play with ratios and proportions by designing a necklace, throwing paint balloons, playing billiards, or shopping for apples! Make predictions about proportions before they are revealed.",
+   "version": "1.0.35",
+   "url": "https://phet.colorado.edu/sims/html/proportion-playground/1.0.35/proportion-playground_en.html"
+  },
+  {
+   "id": "quadrilateral",
+   "title": "Quadrilateral",
+   "subjects": [
+    "Maths"
+   ],
+   "levels": [
+    "elementary-school",
+    "middle-school"
+   ],
+   "classBands": [
+    "1-5",
+    "6-8"
+   ],
+   "siteEligible": true,
+   "bytes": 4528460,
+   "sha256": "e0615c6153da1a8a1fea5955ebb96c433f6bb26e2621822eb470d3ba67ee79f9",
+   "file": "quadrilateral.html",
+   "desc": "Explore the properties of and relationships between named four-sided shapes by moving sides and corners of a quadrilateral.",
+   "version": "1.1.16",
+   "url": "https://phet.colorado.edu/sims/html/quadrilateral/1.1.16/quadrilateral_en.html"
+  },
+  {
+   "id": "quantum-bound-states",
+   "title": "Quantum Bound States",
+   "subjects": [
+    "Chemistry",
+    "Physics"
+   ],
+   "levels": [
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 3007089,
+   "sha256": "de20ad53ad51e5f250fe609a87f40bbcfaf355656b37d296d484528cd64d0250",
+   "file": "quantum-bound-states.html",
+   "desc": "Explore the properties of quantum \"particles\" bound in potential wells. Explore how the shape of a potential well affects the energy levels and wave functions of bound states in one, two, or many wells, and how superposition states evolve in time.",
+   "version": "1.0.0",
+   "url": "https://phet.colorado.edu/sims/html/quantum-bound-states/1.0.0/quantum-bound-states_en.html"
+  },
+  {
+   "id": "quantum-coin-toss",
+   "title": "Quantum Coin Toss",
+   "subjects": [
+    "Chemistry",
+    "Physics"
+   ],
+   "levels": [
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 2420692,
+   "sha256": "525d186bb28ebd4872acfec889bff91156a06daae8a8e7066b24ced14c04dabd",
+   "file": "quantum-coin-toss.html",
+   "desc": "Compare the similarities and differences between classical biased coins and quantum \"coins\" that can be prepared in a superposition of states!",
+   "version": "1.0.6",
+   "url": "https://phet.colorado.edu/sims/html/quantum-coin-toss/1.0.6/quantum-coin-toss_en.html"
+  },
+  {
+   "id": "quantum-measurement",
+   "title": "Quantum Measurement",
+   "subjects": [
+    "Chemistry",
+    "Physics"
+   ],
+   "levels": [
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 2575238,
+   "sha256": "af7928ca8b4e7ec8d81415458507afb0e1f976f5552b79ed3e153952f9dd5f4f",
+   "file": "quantum-measurement.html",
+   "desc": "Explore 2-level quantum systems and the results of measuring quantum states. Discover the similarities and differences between how a flip of a classical biased coin compares to observations of a quantum \"coin\". Discover how a quantum state can be visualized with the Bloch sphere representation.",
+   "version": "1.0.7",
+   "url": "https://phet.colorado.edu/sims/html/quantum-measurement/1.0.7/quantum-measurement_en.html"
+  },
+  {
+   "id": "quantum-wave-interference",
+   "title": "Quantum Wave Interference",
+   "subjects": [
+    "Chemistry",
+    "Physics"
+   ],
+   "levels": [
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 3139328,
+   "sha256": "10c75d8cdfa917cf17a8400b23411a276f16331d563c4294015030aceb932ae0",
+   "file": "quantum-wave-interference.html",
+   "desc": "When do photons, electrons, and atoms behave like particles and when do they behave like waves? Watch waves spread out and interfere as they pass through a double slit, then get detected on a screen as tiny dots. Use quantum detectors to explore how measurements change the waves and the patterns the",
+   "version": "1.0.2",
+   "url": "https://phet.colorado.edu/sims/html/quantum-wave-interference/1.0.2/quantum-wave-interference_en.html"
+  },
+  {
+   "id": "ratio-and-proportion",
+   "title": "Ratio and Proportion",
+   "subjects": [
+    "Maths"
+   ],
+   "levels": [
+    "elementary-school",
+    "middle-school"
+   ],
+   "classBands": [
+    "1-5",
+    "6-8"
+   ],
+   "siteEligible": true,
+   "bytes": 2399931,
+   "sha256": "3b5871326bfa6205cb84adb4082a0a60a22e7e7251159e2fd5596c6b0a4eacca",
+   "file": "ratio-and-proportion.html",
+   "desc": "Play with the left and right hands in different ways, and explore ratio and proportion. Start on the Discover screen to find each challenge ratio by moving the hands. Then, on the Create screen, set your own challenge ratios. Once you've found a challenge ratio, try to move both hands while maintain",
+   "version": "1.2.24",
+   "url": "https://phet.colorado.edu/sims/html/ratio-and-proportion/1.2.24/ratio-and-proportion_en.html"
+  },
+  {
+   "id": "reactants-products-and-leftovers",
+   "title": "Reactants, Products and Leftovers",
+   "subjects": [
+    "Chemistry"
+   ],
+   "levels": [
+    "middle-school",
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "6-8",
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 2564315,
+   "sha256": "44f88a776404d18acb71a202d6a6ef4682486d106436da0c09265e6bbf6f12a8",
+   "file": "reactants-products-and-leftovers.html",
+   "desc": "Create your own sandwich and then see how many sandwiches you can make with different amounts of ingredients. Do the same with chemical reactions. See how many products you can make with different amounts of reactants. Play a game to test your understanding of reactants, products and leftovers. Can ",
+   "version": "1.3.7",
+   "url": "https://phet.colorado.edu/sims/html/reactants-products-and-leftovers/1.3.7/reactants-products-and-leftovers_en.html"
+  },
+  {
+   "id": "resistance-in-a-wire",
+   "title": "Resistance in a Wire",
+   "subjects": [
+    "Maths",
+    "Physics"
+   ],
+   "levels": [
+    "middle-school",
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "6-8",
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 2533260,
+   "sha256": "989a57f9d2b55da6e14e4528f64c0fb6b1d6be806c5c6bc308421cb7fd5d9889",
+   "file": "resistance-in-a-wire.html",
+   "desc": "Observe changes to the equation and wire as you play with the resistivity, length, and area sliders. ",
+   "version": "1.7.2",
+   "url": "https://phet.colorado.edu/sims/html/resistance-in-a-wire/1.7.2/resistance-in-a-wire_en.html"
+  },
+  {
+   "id": "rutherford-scattering",
+   "title": "Rutherford Scattering",
+   "subjects": [
+    "Chemistry",
+    "Physics"
+   ],
+   "levels": [
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 3335115,
+   "sha256": "99f6aab27940bbdd749a947108cd700cfa43391c720369e737d6e417f4dfba4e",
+   "file": "rutherford-scattering.html",
+   "desc": "How did Rutherford figure out the structure of the atom without being able to see it? Simulate the famous experiment in which he disproved the Plum Pudding model of the atom by observing alpha particles bouncing off atoms and determining that they must have a small core.",
+   "version": "1.2.2",
+   "url": "https://phet.colorado.edu/sims/html/rutherford-scattering/1.2.2/rutherford-scattering_en.html"
+  },
+  {
+   "id": "states-of-matter",
+   "title": "States of Matter",
+   "subjects": [
+    "Chemistry",
+    "Physics"
+   ],
+   "levels": [
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 1998341,
+   "sha256": "07c536c32be26adafe769d365e5573cce9bcb8beefe8a903d9d06fb7a93ff695",
+   "file": "states-of-matter.html",
+   "desc": "Watch different types of molecules form a solid, liquid, or gas. Add or remove heat and watch the phase change. Change the temperature or volume of a container and see a pressure-temperature diagram respond in real time. Relate the interaction potential to the forces between molecules.",
+   "version": "1.2.25",
+   "url": "https://phet.colorado.edu/sims/html/states-of-matter/1.2.25/states-of-matter_en.html"
+  },
+  {
+   "id": "states-of-matter-basics",
+   "title": "States of Matter: Basics",
+   "subjects": [
+    "Chemistry",
+    "Physics"
+   ],
+   "levels": [
+    "elementary-school",
+    "middle-school",
+    "high-school"
+   ],
+   "classBands": [
+    "1-5",
+    "6-8",
+    "9-12"
+   ],
+   "siteEligible": true,
+   "bytes": 1911428,
+   "sha256": "1f63cad3cbf378234518f3be6e9cdac76963d4d006573f09d32297f8eabecb3b",
+   "file": "states-of-matter-basics.html",
+   "desc": "Heat, cool and compress atoms and molecules and watch as they change between solid, liquid and gas phases.",
+   "version": "1.2.25",
+   "url": "https://phet.colorado.edu/sims/html/states-of-matter-basics/1.2.25/states-of-matter-basics_en.html"
+  },
+  {
+   "id": "trig-tour",
+   "title": "Trig Tour",
+   "subjects": [
+    "Maths"
+   ],
+   "levels": [
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 4033414,
+   "sha256": "821e6993e4ca45e4ac3f045c20d328f06d95da77810e11ea689ef1785d50c543",
+   "file": "trig-tour.html",
+   "desc": "Take a tour of trigonometry using degrees or radians! Look for patterns in the values and on the graph when you change the value of theta. Compare the graphs of sine, cosine, and tangent.",
+   "version": "1.1.11",
+   "url": "https://phet.colorado.edu/sims/html/trig-tour/1.1.11/trig-tour_en.html"
+  },
+  {
+   "id": "under-pressure",
+   "title": "Under Pressure",
+   "subjects": [
+    "Earth & Space",
+    "Physics"
+   ],
+   "levels": [
+    "middle-school",
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "6-8",
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 1231098,
+   "sha256": "887aa11bcac39d22c0a76de39bfb4ab2d90192c58c67d3761411da4b7283070d",
+   "file": "under-pressure.html",
+   "desc": "Explore pressure under and above water. See how pressure changes as you change fluids, gravity, container shapes, and volume.",
+   "version": "1.1.38",
+   "url": "https://phet.colorado.edu/sims/html/under-pressure/1.1.38/under-pressure_en.html"
+  },
+  {
+   "id": "unit-rates",
+   "title": "Unit Rates",
+   "subjects": [
+    "Maths"
+   ],
+   "levels": [
+    "middle-school",
+    "high-school"
+   ],
+   "classBands": [
+    "6-8",
+    "9-12"
+   ],
+   "siteEligible": true,
+   "bytes": 3166343,
+   "sha256": "f6a5135083f534ed29918dc3a9a6d5df873f0b7110cca7c03fffca737ba24df6",
+   "file": "unit-rates.html",
+   "desc": "Discover the unit rate while shopping for fruits, vegetables, and candy. Construct a double number line and look for patterns. Challenge yourself on the race track as you compare cars with different rates!",
+   "version": "1.1.7",
+   "url": "https://phet.colorado.edu/sims/html/unit-rates/1.1.7/unit-rates_en.html"
+  },
+  {
+   "id": "vector-addition",
+   "title": "Vector Addition",
+   "subjects": [
+    "Maths",
+    "Physics"
+   ],
+   "levels": [
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 2533783,
+   "sha256": "f4f262c207059edc4a494f87f49354670f683b608320c8389d6615a252594248",
+   "file": "vector-addition.html",
+   "desc": "Explore vectors in 1D or 2D, and discover how vectors add together. Specify vectors in Cartesian or polar coordinates, and see the magnitude, angle, and components of each vector. Experiment with vector equations and compare vector sums and differences.",
+   "version": "1.2.6",
+   "url": "https://phet.colorado.edu/sims/html/vector-addition/1.2.6/vector-addition_en.html"
+  },
+  {
+   "id": "vector-addition-equations",
+   "title": "Vector Addition: Equations",
+   "subjects": [
+    "Maths"
+   ],
+   "levels": [
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 2500602,
+   "sha256": "69e4bac4988410b1ae1a7d53f1f8d83fb1f4e5d82e86a4a66e904d66e17a2bfb",
+   "file": "vector-addition-equations.html",
+   "desc": "Experiment with vector equations and compare vector sums and differences. Customize the base vectors or explore scalar multiplication by adjusting the coefficients in equation. Specify vectors in Cartesian or polar coordinates, and view the magnitude, angle, and components of each vector.",
+   "version": "1.2.6",
+   "url": "https://phet.colorado.edu/sims/html/vector-addition-equations/1.2.6/vector-addition-equations_en.html"
+  },
+  {
+   "id": "wave-interference",
+   "title": "Wave Interference",
+   "subjects": [
+    "Earth & Space",
+    "Physics"
+   ],
+   "levels": [
+    "elementary-school",
+    "middle-school",
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "1-5",
+    "6-8",
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 3452701,
+   "sha256": "fce9e08c79f3685073fdfcf9ea4c65fb501df044a2a25d2b0644dab45efc69a5",
+   "file": "wave-interference.html",
+   "desc": "Make waves with a dripping faucet, audio speaker, or laser! Add a second source to create an interference pattern. Put up a barrier to explore single-slit diffraction and double-slit interference. Experiment with diffraction through elliptical, rectangular, or irregular apertures.",
+   "version": "2.1.2",
+   "url": "https://phet.colorado.edu/sims/html/wave-interference/2.1.2/wave-interference_en.html"
+  },
+  {
+   "id": "wave-on-a-string",
+   "title": "Wave on a String",
+   "subjects": [
+    "Chemistry",
+    "Earth & Space",
+    "Maths",
+    "Physics"
+   ],
+   "levels": [
+    "middle-school",
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "6-8",
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 2484136,
+   "sha256": "866e7d4b0e7930029e7448fc40a99814cb08ed9920918acaec3c59864adf4555",
+   "file": "wave-on-a-string.html",
+   "desc": "Explore the wonderful world of waves! Even observe a string vibrate in slow motion. Wiggle the end of the string and make waves, or adjust the frequency and amplitude of an oscillator.",
+   "version": "1.2.6",
+   "url": "https://phet.colorado.edu/sims/html/wave-on-a-string/1.2.6/wave-on-a-string_en.html"
+  },
+  {
+   "id": "waves-intro",
+   "title": "Waves Intro",
+   "subjects": [
+    "Earth & Space",
+    "Physics"
+   ],
+   "levels": [
+    "elementary-school",
+    "middle-school"
+   ],
+   "classBands": [
+    "1-5",
+    "6-8"
+   ],
+   "siteEligible": true,
+   "bytes": 3360697,
+   "sha256": "1d6352da25cf45da5ebc5932cb0928be564810d6222732b5aee350bda2081a97",
+   "file": "waves-intro.html",
+   "desc": "Make waves with a dripping faucet, audio speaker, or laser! Adjust frequency and amplitude, and observe the effects. Hear the sound produced by the speaker, and discover what determines the color of light.",
+   "version": "2.1.2",
+   "url": "https://phet.colorado.edu/sims/html/waves-intro/2.1.2/waves-intro_en.html"
+  },
+  {
+   "id": "ph-scale",
+   "title": "pH Scale",
+   "subjects": [
+    "Biology",
+    "Chemistry",
+    "Earth & Space"
+   ],
+   "levels": [
+    "middle-school",
+    "high-school",
+    "university"
+   ],
+   "classBands": [
+    "6-8",
+    "9-12",
+    "college"
+   ],
+   "siteEligible": true,
+   "bytes": 2842695,
+   "sha256": "fc0c89e6409196fc2d665b81c534bb72de42cc8f6109b6448673bef6a00b2cf1",
+   "file": "ph-scale.html",
+   "desc": "Test the pH of things like coffee, spit, and soap to determine whether each is acidic, basic, or neutral. Visualize the relative number of hydroxide ions and hydronium ions in solution. Switch between logarithmic and linear scales. Investigate whether changing the volume or diluting with water affec",
+   "version": "1.7.8",
+   "url": "https://phet.colorado.edu/sims/html/ph-scale/1.7.8/ph-scale_en.html"
+  },
+  {
+   "id": "ph-scale-basics",
+   "title": "pH Scale: Basics",
+   "subjects": [
+    "Chemistry"
+   ],
+   "levels": [
+    "middle-school"
+   ],
+   "classBands": [
+    "6-8"
+   ],
+   "siteEligible": true,
+   "bytes": 2520415,
+   "sha256": "9f3a36c1bc876912d37fd64a2444cef6d283a09e8fda30570cd91cc23befd02e",
+   "file": "ph-scale-basics.html",
+   "desc": "Test the pH of everyday liquids such as coffee, spit, and soap to determine whether each is acidic, basic, or neutral. Investigate how adding more of a liquid or diluting with water affects pH.",
+   "version": "1.7.7",
+   "url": "https://phet.colorado.edu/sims/html/ph-scale-basics/1.7.7/ph-scale-basics_en.html"
+  }
+ ],
+ "csp": "injected"
+}
