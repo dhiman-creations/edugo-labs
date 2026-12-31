@@ -10,7 +10,7 @@
   "site": "https://phet.colorado.edu",
   "note": "Non-commercial use only. Remove if EduGo ever carries ads or a paid tier."
  },
- "base": "https://REPLACE-WITH-HOST/sims/v1/",
+ "base": "https://dhiman-creations.github.io/edugo-labs/sims/v1/",
  "count": 128,
  "bytes": 384829894,
  "sims": [
